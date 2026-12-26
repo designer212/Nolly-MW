@@ -1,0 +1,23 @@
+{
+  "id": "./",
+  "name": "Nolly MW – Nollywood Movies",
+  "short_name": "Nolly MW",
+  "description": "Discover and watch full-length Nollywood movies from official YouTube channels.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b0b0f",
+  "theme_color": "#0b0b0f",
+  "lang": "en",
+  "categories": ["entertainment"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "My List", "url": "./#/mylist", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Continue Watching", "url": "./#/continue", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] }
+  ]
+}
